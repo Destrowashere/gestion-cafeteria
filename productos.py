@@ -9,7 +9,7 @@ def registrar_producto(nombre, precio, categoria):
     }
     productos.append(producto)
     print("Producto registrado correctamente.")
-      
+
 # Mostrar todos los productos
 def listar_productos():
     if not productos:
@@ -20,4 +20,4 @@ def listar_productos():
         print(f"Nombre: {producto['nombre']}")
         print(f"Precio: ${producto['precio']}")
         print(f"Categoría: {producto['categoria']}")
-        print("-------------------------")   
+        print("-------------------------")
