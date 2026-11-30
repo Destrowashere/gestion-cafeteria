@@ -1,5 +1,4 @@
 productos = []
-
 # Registrar un nuevo producto
 def registrar_producto(nombre, precio, categoria):
     producto = {
